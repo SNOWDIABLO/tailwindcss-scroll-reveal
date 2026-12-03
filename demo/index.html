@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>tailwindcss-scroll-reveal demo</title>
+  <link rel="stylesheet" href="./output.css" />
+  <style>
+    body { font-family: system-ui, sans-serif; margin: 0; background: #0b0b14; color: #f4f4f8; }
+    .wrap { max-width: 720px; margin: 0 auto; padding: 0 24px; }
+    .hero { min-height: 70vh; display: flex; align-items: center; justify-content: center; text-align: center; }
+    .card { background: linear-gradient(135deg,#1b1b2e,#242444); border: 1px solid #33335a;
+            border-radius: 16px; padding: 40px; margin: 28vh 0; box-shadow: 0 20px 60px rgba(0,0,0,.4); }
+    h1 { font-size: 2.4rem; margin: 0 0 8px; }
+    h2 { font-size: 1.6rem; margin: 0 0 8px; }
+    p  { color: #b9b9d6; margin: 0; }
+    .tag { font-family: monospace; color: #8a8aff; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="hero">
+      <div>
+        <h1 class="reveal">tailwindcss-scroll-reveal</h1>
+        <p class="reveal">Scrolle vers le bas pour voir chaque bloc apparaitre.</p>
+      </div>
+    </div>
+
+    <div class="card reveal-up">
+      <h2>reveal-up</h2>
+      <p>Apparait en glissant vers le haut. <span class="tag">class="reveal-up"</span></p>
+    </div>
+
+    <div class="card reveal-left">
+      <h2>reveal-left</h2>
+      <p>Entre depuis la droite. <span class="tag">class="reveal-left"</span></p>
+    </div>
+
+    <div class="card reveal-right">
+      <h2>reveal-right</h2>
+      <p>Entre depuis la gauche. <span class="tag">class="reveal-right"</span></p>
+    </div>
+
+    <div class="card reveal-zoom">
+      <h2>reveal-zoom</h2>
+      <p>Apparait en zoomant. <span class="tag">class="reveal-zoom"</span></p>
+    </div>
+
+    <div class="card reveal-down">
+      <h2>reveal-down</h2>
+      <p>Apparait en glissant vers le bas. <span class="tag">class="reveal-down"</span></p>
+    </div>
+
+    <div style="height: 30vh"></div>
+  </div>
+</body>
+</html>

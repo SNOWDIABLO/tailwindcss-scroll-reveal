@@ -1,0 +1,46 @@
+{
+  "name": "tailwindcss-scroll-reveal",
+  "version": "0.1.0",
+  "description": "Reveal elements on scroll with native CSS scroll-driven animations for Tailwind CSS. Zero runtime JavaScript, respects prefers-reduced-motion.",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "tailwindcss",
+    "tailwind",
+    "tailwind-plugin",
+    "tailwindcss-plugin",
+    "scroll",
+    "scroll-reveal",
+    "scroll-driven-animations",
+    "animation",
+    "reveal",
+    "appear",
+    "aos",
+    "css-animations"
+  ],
+  "author": "SnowDiablo",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SNOWDIABLO/tailwindcss-scroll-reveal.git"
+  },
+  "bugs": {
+    "url": "https://github.com/SNOWDIABLO/tailwindcss-scroll-reveal/issues"
+  },
+  "homepage": "https://github.com/SNOWDIABLO/tailwindcss-scroll-reveal#readme",
+  "peerDependencies": {
+    "tailwindcss": ">=3.0.0"
+  },
+  "scripts": {
+    "test": "node test/plugin.test.js"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.19"
+  }
+}
